@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Yashraj Financial Services (YFS)</title>
+  <meta
+    name="description"
+    content="Privacy Policy of Yashraj Financial Services (YFS), Chinchwad, Pune. Learn how we collect, use, and protect your loan inquiry information."
+  />
+  <meta name="theme-color" content="#0F172A" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/logo.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155',
+            },
+            gold: {
+              500: '#F59E0B',
+              600: '#D97706',
+              700: '#B45309',
+            },
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Playfair Display', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-100 selection:text-slate-900">
+  <!-- =====================================================================
+       STICKY NAVIGATION BAR (MATCHING INDEX.HTML)
+       ===================================================================== -->
+  <header
+    id="site-header"
+    class="sticky top-0 z-40 w-full border-b border-slate-200/80 bg-white/95 backdrop-blur-md transition-shadow duration-200"
+  >
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <!-- Brand Logo & Wordmark -->
+      <a href="./index.html#home" class="group flex items-center gap-3 focus:outline-none">
+        <div
+          class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-black p-0.5 ring-1 ring-amber-500/40 shadow-sm transition-transform duration-200 group-hover:scale-105"
+        >
+          <img
+            src="./assets/logo.png"
+            alt="Yashraj Financial Services YFS Monogram"
+            class="h-full w-full object-contain"
+            onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+          />
+          <svg
+            class="hidden h-9 w-9"
+            viewBox="0 0 64 64"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <line x1="32" y1="8" x2="32" y2="56" stroke="#FFFFFF" stroke-width="1.5" />
+            <text x="15" y="25" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#FFFFFF">Y</text>
+            <text x="27" y="38" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#FFFFFF">F</text>
+            <text x="38" y="51" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#FFFFFF">S</text>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block text-base font-bold tracking-tight text-slate-900 sm:text-lg">
+            Yashraj Financial Services
+          </span>
+          <span class="hidden text-[11px] font-medium tracking-wide text-amber-700 sm:block">
+            YFS &bull; Your plans, held with care
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-7 lg:flex">
+        <a href="./index.html#home" class="text-sm font-semibold text-slate-700 transition-colors hover:text-amber-600">
+          Home
+        </a>
+        <a href="./index.html#loan-products" class="text-sm font-semibold text-slate-700 transition-colors hover:text-amber-600">
+          Loan Products
+        </a>
+        <a href="./index.html#emi-calculator" class="text-sm font-semibold text-slate-700 transition-colors hover:text-amber-600">
+          EMI Calculator
+        </a>
+        <a href="./index.html#why-us" class="text-sm font-semibold text-slate-700 transition-colors hover:text-amber-600">
+          Why Us
+        </a>
+        <a href="./index.html#contact" class="text-sm font-semibold text-slate-700 transition-colors hover:text-amber-600">
+          Contact
+        </a>
+      </nav>
+
+      <!-- Desktop Primary CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-3">
+        <a
+          href="./index.html#contact"
+          class="hidden rounded-lg bg-amber-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-amber-700 hover:shadow focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 sm:inline-flex"
+        >
+          Apply for a Loan
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="inline-flex items-center justify-center rounded-lg border border-slate-200 p-2 text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500 lg:hidden"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <svg id="menu-icon-open" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div
+      id="mobile-menu"
+      class="mobile-menu-panel hidden border-t border-slate-200 bg-white px-4 pb-5 pt-3 lg:hidden"
+    >
+      <nav aria-label="Mobile Navigation" class="flex flex-col space-y-1">
+        <a href="./index.html#home" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-amber-600">
+          Home
+        </a>
+        <a href="./index.html#loan-products" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-amber-600">
+          Loan Products
+        </a>
+        <a href="./index.html#emi-calculator" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-amber-600">
+          EMI Calculator
+        </a>
+        <a href="./index.html#why-us" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-amber-600">
+          Why Us
+        </a>
+        <a href="./index.html#contact" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-amber-600">
+          Contact
+        </a>
+        <div class="pt-2">
+          <a
+            href="./index.html#contact"
+            class="mobile-nav-link block w-full rounded-lg bg-amber-600 px-4 py-3 text-center text-sm font-semibold text-white shadow-sm hover:bg-amber-700"
+          >
+            Apply for a Loan
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="bg-slate-900 py-14 text-white sm:py-16">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <a href="./index.html" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-400 hover:text-amber-300">
+          &larr; Back to Home
+        </a>
+        <h1 class="font-display mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          Privacy Policy
+        </h1>
+        <p class="mt-3 text-sm text-slate-300 sm:text-base">
+          Effective Date: December 2026 &bull; Yashraj Financial Services (YFS)
+        </p>
+      </div>
+    </section>
+
+    <!-- Policy Content -->
+    <section class="py-12 sm:py-16">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <article class="space-y-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-10">
+          <p class="text-sm leading-relaxed text-slate-600 sm:text-base">
+            At <strong>Yashraj Financial Services (&ldquo;YFS&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;)</strong>, we value your trust and are committed to protecting your personal information. True to our promise&mdash;<em>&ldquo;Your plans, held with care&rdquo;</em>&mdash;this Privacy Policy explains how we collect, use, store, and safeguard the information you share when you visit our website or submit a loan inquiry.
+          </p>
+
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 sm:text-xl">1. Information We Collect</h2>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              When you fill out our Loan Inquiry Form or contact us via phone, WhatsApp, or email, we may collect the following personal and financial requirement details voluntarily provided by you:
+            </p>
+            <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              <li><strong>Contact &amp; Identity Details:</strong> Full name, mobile phone number, email address, and city of residence.</li>
+              <li><strong>Loan Requirement Details:</strong> Selected loan category (Personal Loan, Home Loan, Business Loan, Loan Against Property, Vehicle Loan, or Education Loan) and approximate loan amount.</li>
+              <li><strong>Consultation &amp; Follow-up Information:</strong> Any additional eligibility, employment, or property-related context you choose to share with our advisors during a consultation.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 sm:text-xl">2. Purpose of Collection &amp; How We Use Your Information</h2>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              We collect and process your information solely for legitimate financial advisory and customer service purposes in accordance with applicable Indian laws, including:
+            </p>
+            <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              <li>Evaluating your preliminary loan eligibility and structuring suitable financing options.</li>
+              <li>Connecting you with our partner Banks and Non-Banking Financial Companies (NBFCs) strictly in connection with the loan product you inquired about.</li>
+              <li>Contacting you via telephone, WhatsApp, SMS, or email to schedule consultations, share lender comparisons, and guide you through documentation.</li>
+              <li>Providing responsive customer support and complying with statutory or regulatory requirements where applicable.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 sm:text-xl">3. Non-Sale of Personal Data &amp; Limited Sharing</h2>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              <strong>We do not sell, rent, lease, or trade your personal information to unrelated third-party marketers or data brokers.</strong>
+            </p>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              Your inquiry details are shared only: (a) with authorized Banks, NBFCs, or lending institutions for the purpose of evaluating and processing your specific loan request; (b) with essential service providers (such as secure form-forwarding or communication tools) strictly to deliver your inquiry to our team; or (c) when required by Indian law, regulation, or government authority.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 sm:text-xl">4. Data Protection &amp; Retention</h2>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              We implement reasonable administrative, technical, and organizational safeguards to protect your inquiry data against unauthorized access, misuse, alteration, or disclosure. Our static website uses HTTPS encryption when hosted over secure connections. We retain your inquiry details only for as long as necessary to assist you with your loan consultation or as required under applicable Indian laws.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 sm:text-xl">5. Your Rights: Access, Correction &amp; Deletion</h2>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              In alignment with Indian data protection principles, you have the right to:
+            </p>
+            <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              <li>Request access to or confirmation of the personal inquiry details you have shared with us.</li>
+              <li>Request correction or updating of any inaccurate or outdated contact information.</li>
+              <li>Withdraw your consent for follow-up communication or request deletion of your inquiry records at any time (subject to any mandatory legal retention obligations).</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 sm:text-xl">6. Third-Party Links &amp; Policy Updates</h2>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">
+              Our website may include links to external services such as Google Maps or WhatsApp. Once you leave our website, your interactions are governed by the privacy policies of those respective platforms. We may update this Privacy Policy periodically; the revised version will be posted on this page with an updated effective date.
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 bg-slate-50 p-6">
+            <h2 class="text-lg font-bold text-slate-900">7. Contact Us &amp; Grievance Office</h2>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              If you have any questions regarding this Privacy Policy or wish to update or delete your inquiry data, please contact our office:
+            </p>
+            <div class="mt-4 space-y-1.5 text-sm text-slate-700">
+              <p><strong>Yashraj Financial Services (YFS)</strong></p>
+              <p>Office No. 302, 3rd Floor, Bramha Sky Uzuri, Near Hotel Ginger, Chinchwad, Pune &ndash; 411018, Maharashtra, India</p>
+              <p>Business Hours: Monday &ndash; Saturday, 10:00 AM &ndash; 7:00 PM</p>
+              <p>Phone: <a href="tel:[INSERT PHONE]" class="font-semibold text-amber-700 hover:underline">[INSERT PHONE]</a></p>
+              <p>Email: <a href="mailto:[INSERT EMAIL]" class="font-semibold text-amber-700 hover:underline">[INSERT EMAIL]</a></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER (MATCHING INDEX.HTML)
+       ===================================================================== -->
+  <footer class="border-t border-slate-800 bg-slate-900 text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-14">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
+        <!-- Brand Column -->
+        <div class="lg:col-span-5">
+          <div class="flex items-center gap-3.5">
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-black p-1 ring-1 ring-amber-500/40">
+              <img
+                src="./assets/logo.png"
+                alt="Yashraj Financial Services Logo"
+                class="h-full w-full object-contain"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <span class="hidden font-display text-lg font-bold text-amber-400">YFS</span>
+            </div>
+            <div>
+              <p class="text-lg font-bold text-white">Yashraj Financial Services</p>
+              <p class="font-display text-sm italic text-amber-400">&ldquo;Your plans, held with care&rdquo;</p>
+            </div>
+          </div>
+          <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-400">
+            Dedicated loan advisory firm in Chinchwad, Pune assisting individuals, families, and MSMEs across India with transparent financing guidance.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-400">Quick Links</h3>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="./index.html#home" class="hover:text-white">Home</a></li>
+            <li><a href="./index.html#loan-products" class="hover:text-white">Loan Products</a></li>
+            <li><a href="./index.html#emi-calculator" class="hover:text-white">EMI Calculator</a></li>
+            <li><a href="./index.html#why-us" class="hover:text-white">Why Choose YFS</a></li>
+            <li><a href="./index.html#contact" class="hover:text-white">Loan Inquiry &amp; Contact</a></li>
+            <li><a href="./privacy-policy.html" class="text-amber-400">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Registered Office -->
+        <div class="lg:col-span-4">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-400">Registered Office</h3>
+          <address class="mt-4 not-italic text-sm leading-relaxed text-slate-300">
+            Office No. 302, 3rd Floor, Bramha Sky Uzuri,<br />
+            Near Hotel Ginger, Chinchwad,<br />
+            Pune &ndash; 411018, Maharashtra, India
+          </address>
+          <p class="mt-3 text-xs text-slate-400">Mon &ndash; Sat: 10:00 AM &ndash; 7:00 PM</p>
+          <p class="mt-2 text-xs text-slate-400">
+            Phone: <a href="tel:[INSERT PHONE]" class="text-slate-200 hover:text-amber-400">[INSERT PHONE]</a> &bull;
+            Email: <a href="mailto:[INSERT EMAIL]" class="text-slate-200 hover:text-amber-400">[INSERT EMAIL]</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Advisory Disclaimer -->
+      <div class="mt-10 border-t border-slate-800 pt-7 text-xs leading-relaxed text-slate-400">
+        <p>
+          <strong class="text-slate-300">Disclaimer:</strong> Yashraj Financial Services (YFS) is an independent loan advisory and facilitation firm. Loan sanctions, disbursals, interest rates, processing fees, and repayment tenures are solely at the discretion of the respective partner Banks and NBFCs, subject to their credit appraisal, policies, and applicant eligibility. Calculations shown in the EMI calculator are illustrative estimates only.
+        </p>
+        <div class="mt-4 flex flex-col items-start justify-between gap-2 sm:flex-row sm:items-center">
+          <p>&copy; <span id="current-year">2026</span> Yashraj Financial Services (YFS). All rights reserved.</p>
+          <a href="./privacy-policy.html" class="font-medium text-amber-400">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="./js/main.js"></script>
+</body>
+</html>
