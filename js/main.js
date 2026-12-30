@@ -465,7 +465,9 @@
           headers: { Accept: 'application/json' },
         });
 
-        if (response.ok) {
+        const result = await response.json().catch(() => null);
+
+        if (response.ok && (!result || result.success !== false)) {
           form.reset();
           setStatus(
             'success',
